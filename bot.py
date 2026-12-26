@@ -8,8 +8,8 @@ from telegram.ext import (
     filters,
 )
 
-TOKEN = "8528124475:AAG85EqyIykd2Qh5qlb_AIvBl-86OPkp9Yc"
-ADMIN_ID = 8070931135
+TOKEN = ""
+ADMIN_ID = 
 
 PHONE, FULLNAME, AGE, CITY, ADDRESS, INTRO, EXPERIENCE, PHOTO = range(8)
 
